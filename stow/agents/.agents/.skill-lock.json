@@ -559,6 +559,35 @@
       "pluginName": "mattpocock-skills",
       "installedAt": "2026-10-06T09:09:11.453Z",
       "updatedAt": "2026-10-06T09:09:11.453Z"
+    },
+    "code-simplifier": {
+      "source": "getsentry/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/getsentry/skills.git",
+      "skillPath": "skills/code-simplifier/SKILL.md",
+      "skillFolderHash": "f1e945be4e7ef079a2cc8c8663deccb81d436b2a",
+      "installedAt": "2026-11-12T08:11:39.155Z",
+      "updatedAt": "2026-11-12T08:11:39.155Z"
+    },
+    "find-bugs": {
+      "source": "getsentry/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/getsentry/skills.git",
+      "skillPath": "skills/find-bugs/SKILL.md",
+      "skillFolderHash": "511ece7796877f203c57a2c45a9068ee82587c88",
+      "installedAt": "2026-11-12T08:11:39.157Z",
+      "updatedAt": "2026-11-12T08:11:39.157Z"
+    },
+    "prune-tests": {
+      "source": "caldoai/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/caldoai/skills.git",
+      "commit": "d5b68dace378219890d821adb3685538e2c69b04",
+      "skillPath": "skills/prune-tests/SKILL.md",
+      "skillFolderHash": "ce146c99c6d45423256d855fc17a5ec48126862a",
+      "pluginName": "prune-tests",
+      "installedAt": "2026-11-18T12:50:14.937Z",
+      "updatedAt": "2026-11-18T12:50:14.937Z"
     }
   },
   "dismissed": {
@@ -570,11 +599,13 @@
     "codex",
     "cursor",
     "droid",
+    "fx",
     "gemini-cli",
     "github-copilot",
     "kilo",
     "kimi-code-cli",
     "opencode",
+    "pi",
     "warp",
     "zed",
     "claude-code"
